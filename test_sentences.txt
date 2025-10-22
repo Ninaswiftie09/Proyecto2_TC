@@ -1,0 +1,7 @@
+# Frases aceptadas
+She eats a cake with a fork
+The cat drinks the beer
+
+# Frases no aceptadas
+Eats she cake
+The fork eats the soup
