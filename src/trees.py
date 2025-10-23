@@ -34,7 +34,7 @@ def build_one_tree(tokens: List[str], S: str, back: Back) -> Optional[Node]:
     # Construye el árbol desde la raíz (símbolo inicial)
     return build(0, n, S)
 
-# Convierte el árbol a formato bracketed (entre paréntesis)
+# Convierte el árbol a formato entre paréntesis
 def tree_to_bracketed(t: Node) -> str:
     if t.token is not None:
         return f"({t.label} {t.token})"

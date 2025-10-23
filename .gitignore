@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# --- Virtualenv ---
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- VSCode ---
+.vscode/
+
+# --- Archivos generados ---
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db

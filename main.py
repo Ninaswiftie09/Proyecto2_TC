@@ -7,7 +7,7 @@ from src.cnf import terminalize_and_binarize
 from src.cyk import cyk_parse
 from src.trees import build_one_tree, tree_to_bracketed
 
-# Convierte la gramática original a CNF paso por paso
+# Convierte la gramática original a CNF paso por paso 
 def to_cnf_pipeline(G: dict, start: str = "S") -> tuple[dict, dict, dict, str]:
     # Elimina epsilon-producciones, unitarias y símbolos inútiles
     G1 = remove_epsilons(G, start_symbol=start)
@@ -18,7 +18,7 @@ def to_cnf_pipeline(G: dict, start: str = "S") -> tuple[dict, dict, dict, str]:
     return P_term, P_bin, cnf_debug, start
 
 def main() -> int:
-    # Busca el archivo grammar.txt en la raíz del proyecto
+    # Busca el archivo grammar.txt en la carpeta del proyecto
     grammar_path = Path("grammar.txt")
     if not grammar_path.exists():
         print("No se encontró el archivo 'grammar.txt' en la carpeta del proyecto.")
